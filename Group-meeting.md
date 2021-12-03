@@ -1,0 +1,28 @@
+# Group meeting schedule
+
+## This Term (Michaelmas 2021)
+
+| Date | Presenter |  Topic |
+| ------------- | ------------- | ------------- |
+| 07/12/2021 | Miriam |   | 
+| 14/12/2021 | Nik | | 
+
+## Next Term - (Hilary 2022)
+
+| Date | Presenter |  Topic |
+| ------------- | ------------- | ------------- |
+| 11/01/2022 |Emmanuelle|   | 
+| 18/01/2022 |Lino| | 
+|25/01/2022|Sinan||
+|01/02/2022|Simon||
+|08/02/2022|Luis||
+|15/02/2022|Robbie||
+|01/03/2022|Chaimma||
+|08/03/2022|Yunong||
+|15/03/2022|Brynelle||
+|22/03/2022|Jessica||
+|29/03/2022|Miriam||
+|05/04/2022|Nik||
+
+
+# Past Group meeting
