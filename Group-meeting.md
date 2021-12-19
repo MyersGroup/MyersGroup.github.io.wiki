@@ -4,8 +4,8 @@
 
 | Date | Presenter |  Topic |
 | ------------- | ------------- | ------------- |
-| 07/12/2021 | Nik |   | 
-| 14/12/2021 | Miriam | | 
+| 07/12/2021 | Nik | Research update  | 
+| 14/12/2021 | Miriam | Research update | 
 
 ## Next Term - (Hilary 2022)
 
