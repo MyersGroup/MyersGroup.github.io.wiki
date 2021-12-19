@@ -1,10 +1,6 @@
 # Group meeting schedule
 
-
-
-
-
-## Next Term - (Hilary 2022)
+## This term - (Hilary 2022)
 
 | Date | Presenter |  Topic |
 | ------------- | ------------- | ------------- |
