@@ -1,11 +1,8 @@
 # Group meeting schedule
 
-## This Term (Michaelmas 2021)
 
-| Date | Presenter |  Topic |
-| ------------- | ------------- | ------------- |
-| 07/12/2021 | Nik | Research update  | 
-| 14/12/2021 | Miriam | Research update | 
+
+
 
 ## Next Term - (Hilary 2022)
 
@@ -26,3 +23,9 @@
 
 
 # Past Group meeting
+
+## Michaelmas 2021
+| Date | Presenter |  Topic |
+| ------------- | ------------- | ------------- |
+| 07/12/2021 | Nik | Research update  | 
+| 14/12/2021 | Miriam | Research update | 
