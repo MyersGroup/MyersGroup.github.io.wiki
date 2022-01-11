@@ -4,7 +4,7 @@
 
 | Date | Presenter |  Topic |
 | ------------- | ------------- | ------------- |
-| 11/01/2022 |Emmanuelle|   | 
+| 11/01/2022 |Emmanuelle| Research update  | 
 | 18/01/2022 |Lino| | 
 |25/01/2022|Sinan||
 |01/02/2022|Simon||
