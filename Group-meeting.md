@@ -5,9 +5,9 @@
 | Date | Presenter |  Topic |
 | ------------- | ------------- | ------------- |
 | 11/01/2022 |Emmanuelle| Research update  | 
-| 18/01/2022 |Lino| | 
-|25/01/2022|Sinan||
-|01/02/2022|Simon||
+| 18/01/2022 |Lino|Research update| 
+|25/01/2022|Sinan|Research update|
+|01/02/2022|Ana||
 |08/02/2022|Luis||
 |15/02/2022|Robbie||
 |01/03/2022|Chaimma||
