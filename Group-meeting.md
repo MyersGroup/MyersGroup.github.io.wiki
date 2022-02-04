@@ -17,7 +17,7 @@
 |29/03/2022|Miriam||
 |05/04/2022|Nik||
 |12/04/2022|Ana||
-|12/04/2022|Ipsita||
+|19/04/2022|Ipsita||
 
 
 # Past Group meeting
