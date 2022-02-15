@@ -9,14 +9,14 @@
 |25/01/2022|Sinan|Research update|
 |01/02/2022|Ana|Journal club: [Bayesian phylogenetic effective sample size through the lens of Monte Carlo error](https://arxiv.org/abs/2109.07629)|
 |08/02/2022|Luis||
-|15/02/2022|Robbie||
-|01/03/2022|Simon||
-|08/03/2022|Yunong||
-|15/03/2022|Brynelle||
-|22/03/2022|Jessica||
-|29/03/2022|Miriam||
-|05/04/2022|Nik||
-|12/04/2022|Ipsita||
+|15/02/2022|Sinan||
+|01/03/2022|Yunong||
+|08/03/2022|Brynelle||
+|15/03/2022|Jessica||
+|22/03/2022|Nik||
+|29/03/2022|Ipsita||
+|05/04/2022|Robbie||
+|12/04/2022|Simon||
 |19/04/2022|||
 
 
