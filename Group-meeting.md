@@ -8,8 +8,8 @@
 | 18/01/2022 |Lino|Research update| 
 |25/01/2022|Sinan|Research update|
 |01/02/2022|Ana|Journal club: [Bayesian phylogenetic effective sample size through the lens of Monte Carlo error](https://arxiv.org/abs/2109.07629)|
-|08/02/2022|Luis||
-|15/02/2022|Sinan||
+|08/02/2022|Luis|Journal club: [DeepNull models non-linear covariate effects to improve phenotypic prediction and association power](https://www.nature.com/articles/s41467-021-27930-0)|
+|15/02/2022|Sinan|Journal club: [Fine mapping review](https://www.nature.com/articles/s41576-018-0016-z#Sec26)|
 |01/03/2022|Yunong||
 |08/03/2022|Brynelle||
 |15/03/2022|Jessica||
@@ -17,7 +17,6 @@
 |29/03/2022|Ipsita||
 |05/04/2022|Robbie||
 |12/04/2022|Simon||
-|19/04/2022|||
 
 
 # Past Group meeting
