@@ -11,7 +11,7 @@
 |08/02/2022|Luis|Journal club: [DeepNull models non-linear covariate effects to improve phenotypic prediction and association power](https://www.nature.com/articles/s41467-021-27930-0)|
 |15/02/2022|Sinan|Journal club: [Fine mapping review](https://www.nature.com/articles/s41576-018-0016-z#Sec26)|
 |22/02/2022|Yunong||
-|01/02/2022|Brynelle||
+|01/03/2022|Brynelle||
 |08/03/2022|Jessica||
 |15/03/2022|Nik||
 |22/03/2022|Ipsita||
