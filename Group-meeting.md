@@ -18,6 +18,7 @@
 |29/03/2022|Robbie||
 |05/04/2022|Simon||
 
+
 # Trinity Term 2022
 
 | Date | Presenter |  Topic |
@@ -34,7 +35,7 @@
 |28/06/2022|Ipsita||
 |05/07/2022|Robbie||
 |12/07/2022|Simon||
-
+|19/07/2022|Hrushikesh||
 
 
 # Past Group meeting
