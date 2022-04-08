@@ -28,7 +28,7 @@
 | 14/12/2021 | Miriam | Research update | 
 
 
-## This term - (Hilary 2022)
+## Hilary 2022
 
 | Date | Presenter |  Topic |
 | ------------- | ------------- | ------------- |
