@@ -1,25 +1,6 @@
 # Group meeting schedule
 
-## This term - (Hilary 2022)
-
-| Date | Presenter |  Topic |
-| ------------- | ------------- | ------------- |
-| 11/01/2022 |Emmanuelle| Research update  | 
-| 18/01/2022 |Lino|Research update| 
-|25/01/2022|Sinan|Research update|
-|01/02/2022|Ana|Journal club: [Bayesian phylogenetic effective sample size through the lens of Monte Carlo error](https://arxiv.org/abs/2109.07629)|
-|08/02/2022|Luis|Journal club: [DeepNull models non-linear covariate effects to improve phenotypic prediction and association power](https://www.nature.com/articles/s41467-021-27930-0)|
-|15/02/2022|Sinan|Journal club: [Fine mapping review](https://www.nature.com/articles/s41576-018-0016-z#Sec26)|
-|22/02/2022|Yunong||
-|01/03/2022|Brynelle||
-|08/03/2022|Jessica||
-|15/03/2022|Nik||
-|22/03/2022|Ipsita||
-|29/03/2022|Robbie||
-|05/04/2022|Simon||
-
-
-# Trinity Term 2022
+# This term (Trinity Term 2022)
 
 | Date | Presenter |  Topic |
 | ------------- | ------------- | ------------- |
@@ -45,3 +26,22 @@
 | ------------- | ------------- | ------------- |
 | 07/12/2021 | Nik | Research update  | 
 | 14/12/2021 | Miriam | Research update | 
+
+
+## This term - (Hilary 2022)
+
+| Date | Presenter |  Topic |
+| ------------- | ------------- | ------------- |
+| 11/01/2022 |Emmanuelle| Research update  | 
+| 18/01/2022 |Lino|Research update| 
+|25/01/2022|Sinan|Research update|
+|01/02/2022|Ana|Journal club: [Bayesian phylogenetic effective sample size through the lens of Monte Carlo error](https://arxiv.org/abs/2109.07629)|
+|08/02/2022|Luis|Journal club: [DeepNull models non-linear covariate effects to improve phenotypic prediction and association power](https://www.nature.com/articles/s41467-021-27930-0)|
+|15/02/2022|Sinan|Journal club: [Fine mapping review](https://www.nature.com/articles/s41576-018-0016-z#Sec26)|
+|22/02/2022|Yunong|Journal club: [Ebernabeu et al., 2021, Sex difference in genetic architecture in the UK Biobank](https://www.nature.com/articles/s41588-021-00912-0)|
+|01/03/2022|Brynelle|Research update|
+|08/03/2022|Jessica|Research update|
+|15/03/2022|Nik|Research update|
+|22/03/2022|Ipsita|Research update|
+|29/03/2022|Probgen||
+|05/04/2022|Robbie|Journal club: [Okbay et al. 2022, Polygenic prediction of education attainment within and between families from GWAS in 3 million individuals](https://www.nature.com/articles/s41588-022-01016-z) ([slides](https://twitter.com/AlexTISYoung/status/1509557326935576577?s=20&t=J53bH-HdicUy8Ss3dfd2ZA)) ([twitter](https://twitter.com/AlexTISYoung/status/1509557326935576577?s=20&t=J53bH-HdicUy8Ss3dfd2ZA))|
