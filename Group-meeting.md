@@ -4,8 +4,8 @@
 
 | Date | Presenter |  Topic |
 | ------------- | ------------- | ------------- |
-|03/05/2022|Simon||
-|10/05/2022|Lino||
+|03/05/2022|Simon|[Cagan et al., 2022, Somatic mutation rates scale with lifespan across mammals](https://www.nature.com/articles/s41586-022-04618-z)|
+|10/05/2022|Lino|[Weissbrod et al., 2022, Leveraging fine-mapping and multipopulation training data to improve cross-population polygenic risk scores](https://www.nature.com/articles/s41588-022-01036-9)|
 |17/05/2022|Luis||
 |24/05/2022|Anjali||
 |31/05/2022|Sinan||
