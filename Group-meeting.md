@@ -15,6 +15,7 @@
 |06/12/2022|Ana||
 |13/12/2022|Robbie||
 
+Next: Robert, Isobel
 
 # Past Group meeting
 
