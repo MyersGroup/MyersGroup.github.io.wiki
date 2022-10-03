@@ -4,19 +4,16 @@
 
 | Date | Presenter |  Topic |
 | ------------- | ------------- | ------------- |
-|03/05/2022|Simon|[Cagan et al., 2022, Somatic mutation rates scale with lifespan across mammals](https://www.nature.com/articles/s41586-022-04618-z)|
-|10/05/2022|Lino|[Weissbrod et al., 2022, Leveraging fine-mapping and multipopulation training data to improve cross-population polygenic risk scores](https://www.nature.com/articles/s41588-022-01036-9)|
-|17/05/2022|Luis||
-|24/05/2022|Anjali||
-|31/05/2022|Sinan||
-|07/06/2022|Yunong||
-|14/06/2022|Nik||
-|21/06/2022|Jessica||
-|28/06/2022|Brynelle||
-|05/06/2022|Ipsita||
-|12/07/2022|Hrushikesh||
-|19/07/2022|Ana||
-|26/07/2022|Robbie||
+|11/10/2022|Simon||
+|18/10/2022|Lino||
+|25/10/2022|Luis||
+|01/11/2022|Yunong||
+|08/11/2022|Nik||
+|15/11/2022|Brynelle||
+|22/11/2022|Ipsita||
+|29/11/2022|Hrushikesh||
+|06/12/2022|Ana||
+|13/12/2022|Robbie||
 
 
 # Past Group meeting
@@ -45,3 +42,23 @@
 |22/03/2022|Ipsita|Research update|
 |29/03/2022|Probgen||
 |05/04/2022|Robbie|Journal club: [Okbay et al. 2022, Polygenic prediction of education attainment within and between families from GWAS in 3 million individuals](https://www.nature.com/articles/s41588-022-01016-z) ([slides](https://twitter.com/AlexTISYoung/status/1509557326935576577?s=20&t=J53bH-HdicUy8Ss3dfd2ZA)) ([twitter](https://twitter.com/AlexTISYoung/status/1509557326935576577?s=20&t=J53bH-HdicUy8Ss3dfd2ZA))|
+
+
+# Trinity 2022
+# This term (Trinity Term 2022)
+
+| Date | Presenter |  Topic |
+| ------------- | ------------- | ------------- |
+|03/05/2022|Simon|[Cagan et al., 2022, Somatic mutation rates scale with lifespan across mammals](https://www.nature.com/articles/s41586-022-04618-z)|
+|10/05/2022|Lino|[Weissbrod et al., 2022, Leveraging fine-mapping and multipopulation training data to improve cross-population polygenic risk scores](https://www.nature.com/articles/s41588-022-01036-9)|
+|17/05/2022|Luis||
+|24/05/2022|Anjali||
+|31/05/2022|Sinan||
+|07/06/2022|Yunong||
+|14/06/2022|Nik||
+|21/06/2022|Jessica||
+|28/06/2022|Brynelle||
+|05/06/2022|Ipsita||
+|12/07/2022|Hrushikesh||
+|19/07/2022|Ana||
+|26/07/2022|Robbie||
