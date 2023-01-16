@@ -1,22 +1,22 @@
 # Group meeting schedule
 
-# This term (Trinity Term 2022)
+# This term (Hilary 2023)
 
 | Date | Presenter |  Topic |
 | ------------- | ------------- | ------------- |
-|11/10/2022|Ana|Research update|
-|18/10/2022|Robbie||
-|25/10/2022|Simon||
-|01/11/2022|Yunong||
-|08/11/2022|Luis||
-|15/11/2022|Martin||
-|22/11/2022|Nik||
-|29/11/2022|Brynelle||
-|06/12/2022|Ipsita||
-|13/12/2022|Hrushikesh||
-
-
-Next: Martin, Isobel
+|17/01/2023|Ana||
+|24/01/2023|Isobel||
+|31/01/2023|Lino||
+|07/02/2023|Hrushikesh||
+|14/02/2023|Robbie||
+|21/02/2023|Simon||
+|28/02/2023|Yunong||
+|07/03/2023|Martin||
+|14/03/2023|Nik||
+|21/03/2023|Brynelle||
+|28/03/2023|Ipsita||
+|04/04/2023|Sinan||
+|11/04/2023|Luis||
 
 # Past Group meeting
 
@@ -64,3 +64,22 @@ Next: Martin, Isobel
 |12/07/2022|Hrushikesh||
 |19/07/2022|Ana||
 |26/07/2022|Robbie||
+
+
+
+# Michaelmas Term 2022)
+
+| Date | Presenter |  Topic |
+| ------------- | ------------- | ------------- |
+|11/10/2022|Ana|Research update|
+|18/10/2022|Robbie||
+|25/10/2022|Simon||
+|01/11/2022|Yunong||
+|08/11/2022|Luis||
+|15/11/2022|Martin||
+|22/11/2022|Nik||
+|29/11/2022|Brynelle||
+|06/12/2022|Ipsita||
+|13/12/2022|Hrushikesh||
+
+Next: Martin, Isobel
