@@ -66,6 +66,22 @@ As a basic example, here is a Bash script which submits a 5min job to `smew02` r
 
 The lack of a shared storage system and the fact that the compute nodes are not externally accessible via `ssh` makes copying files to/from the smew servers non-trivial.
 
+## New! Using the 'bitbucket' shared filesystem
+
+A shared filesystem accessible from all departmental Linux systems (including smew!) is now available at `/vols/bitbucket/`. This was set up in December 2022 and is at an 'early access' stage and still under development.
+
+Your personal space in this file system is in `/vols/bitbucket/username/`. You can copy a file to this system from your local machine with a command like the following ([rsync](https://linux.die.net/man/1/rsync) is also reported to work):
+```
+scp myfile.txt username@gate.stats.ox.ac.uk:/vols/bitbucket/username/
+```
+Copying a file from the 'bitbucket' to your local machine is very similar:
+```
+scp username@gate.stats.ox.ac.uk:/vols/bitbucket/username/myfile.txt ./
+```
+Finally, you can access the in this directory from either `smew01` or `smew02` simply at `/vols/bitbucket/username/myfile.txt`.
+
+The procedures below are more cumbersome but were needed before the new 'bitbucket' became available. We keep these instructions here for future reference.
+
 ## Copying a file from a local system to your Stats home directory
 
 Suppose you have a file `~/myfile.txt` in your home directory on your local machine (e.g. a laptop). You can copy this file to your Statistics home directory by sending it via `scp` to the gateway server:
