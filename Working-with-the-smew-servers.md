@@ -1,13 +1,13 @@
 This page provides some basic documentation on how to use the group's smew servers, which are integrated into the server network of the Department of Statistics.
 
-## Overview and resources
+# Overview and resources
 
 We have two servers, called `smew01` and `smew02`, each with the following specifications:
 - 36 CPUs;
 - 375GB of RAM;
 - 1TB of disk space.
 
-## Accessing the servers
+# Accessing the servers
 
 To access these servers, you must first log in to the department's gateway server using the following command (see [this page](https://www.stats.ox.ac.uk/it-support) on the Statistics website for more info):
 
@@ -21,7 +21,7 @@ ssh greytail
 ```
 Your prompt should now have changed from `blackcap2{username}%` to `greytail{username}%`.
 
-### Quick access
+## Quick access
 
 As of this writing in Feb 2023, there is no shared storage system for the departmental servers, although one is being prepared. This means that to access the storage of either of the smew servers, you must submit a job to run on that server.
 
@@ -31,7 +31,7 @@ srun --pty -t 0:30:0 -M swan --partition=smew01-debug bash
 ```
 (Replace `smew01` with `smew02` for accessing the latter server.) Once you do this, you may find that your prompt has not changed and remains `greytail{username}%`. However, if you now run `hostname` you should see `smew01.cpu.stats.ox.ac.uk` which means that you are now running an interactive Bash session on `smew01` and can browse the system's storage as usual.
 
-### Interactive session
+## Interactive session
 
 If you wish to do some computational work on one of the servers interactively (meaning that you have access to a command-line prompt and can run commands in real time without pre-specifying them in a script), you can submit an interactive job to the `interactive-cpu` partition with Slurm.
 
@@ -42,7 +42,7 @@ Interactive jobs have a maximum duration of 12 hours. You may request up to the 
 srun --pty -t 12:00:00 -M swan --partition=interactive-cpu -n 4 --mem=64GB bash
 ```
 
-### Submitting a (non-interactive) batch job
+## Submitting a (non-interactive) batch job
 
 For longer jobs, you can submit a 'batch' job with Slurm using the `sbatch` command (official documentation [here](https://slurm.schedmd.com/sbatch.html)) rather than `srun`. See [this page](https://internal.stats.ox.ac.uk/it-support/computation/slurm/) on the internal (SSO login required) Stats IT pages for a detailed description of how to use Slurm on the department's servers.
 
@@ -62,11 +62,11 @@ As a basic example, here is a Bash script which submits a 5min job to `smew02` r
 {Bash commands here}
 ```
 
-## Moving files to and from the servers
+# Moving files to and from the servers
 
 The lack of a shared storage system and the fact that the compute nodes are not externally accessible via `ssh` makes copying files to/from the smew servers non-trivial.
 
-### Copying a file from a local system to your Stats home directory
+## Copying a file from a local system to your Stats home directory
 
 Suppose you have a file `~/myfile.txt` in your home directory on your local machine (e.g. a laptop). You can copy this file to your Statistics home directory by sending it via `scp` to the gateway server:
 ```
@@ -75,7 +75,7 @@ scp ~/myfile.txt username@gate.stats.ox.ac.uk:~/
 
 You should now be able to find your file in the `/homes/username` directory once you log in to the gateway server, or directly in the storage accessible from you Stats desktop machine.
 
-### Copying a file from your Stats home directory to smew
+## Copying a file from your Stats home directory to smew
 
 Once you have the file in your home directory on the Statistics network, you can copy it to `smew01` or `smew02` by starting an interactive section the server you wish to copy the file to and then using `scp` to copy it from your home directory.
 
@@ -90,7 +90,7 @@ scp username@greytail.stats.ox.ac.uk:~/myfile.txt ~/
 ```
 This will place the file in your home directory on `smew01` (`/homes/username`).
 
-### Copying a file from smew to your Stats home directory and then to a local machine
+## Copying a file from smew to your Stats home directory and then to a local machine
 
 Let's now do the reverse operation and copy the file from smew onto our Stats home directory and finally to our local machine.
 
