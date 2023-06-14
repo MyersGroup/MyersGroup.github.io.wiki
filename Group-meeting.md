@@ -6,13 +6,13 @@
 |26/04/2023|Ipsita||
 |03/05/2023|Lino||
 |10/05/2023|Isobel||
-|17/05/2023|Robbie||
-|24/05/2023|Simon||
-|31/05/2023|Yunong||
-|07/06/2023|Martin||
-|14/06/2023|Nik||
-|21/06/2023|Brynelle||
-|28/06/2023|Hrushikesh||
+|24/05/2023|Robbie||
+|31/05/2023|Simon||
+|07/06/2023|Yunong||
+|14/06/2023|Martin||
+|21/06/2023|Nik||
+|28/06/2023|Brynelle||
+|05/07/2023|Hrushikesh||
 
 
 # Past Group meeting
