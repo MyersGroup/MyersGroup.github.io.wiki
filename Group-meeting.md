@@ -1,18 +1,19 @@
 # Group meeting schedule
 
-# This term (Trinity 2023)
+# This term (Hilary 2024)
 | Date | Presenter |  Topic |
 | ------------- | ------------- | ------------- |
-|26/04/2023|Ipsita||
-|03/05/2023|Lino||
-|10/05/2023|Isobel||
-|24/05/2023|Robbie||
-|31/05/2023|Simon||
-|07/06/2023|Yunong||
-|14/06/2023|Martin||
-|21/06/2023|Nik||
-|28/06/2023|Brynelle||
-|05/07/2023|Hrushikesh||
+|24/01/2024|Ipsita||
+|31/01/2024|Lino||
+|07/02/2024|Isobel||
+|14/02/2024|Simon||
+|21/02/2024|Yunong||
+|28/02/2024|Martin||
+|06/03/2024|Nik||
+|13/03/2024|Brynelle||
+|20/03/2024|Hrushikesh||
+
+
 
 
 # Past Group meeting
@@ -94,3 +95,18 @@ Next: Martin, Isobel
 |22/03/2023|Nik||
 |29/03/2023|Brynelle||
 |05/04/2023|Hrushikesh||
+
+
+# (Trinity 2023)
+| Date | Presenter |  Topic |
+| ------------- | ------------- | ------------- |
+|26/04/2023|Ipsita||
+|03/05/2023|Lino||
+|10/05/2023|Isobel||
+|24/05/2023|Robbie||
+|31/05/2023|Simon||
+|07/06/2023|Yunong||
+|14/06/2023|Martin||
+|21/06/2023|Nik||
+|28/06/2023|Brynelle||
+|05/07/2023|Hrushikesh||
