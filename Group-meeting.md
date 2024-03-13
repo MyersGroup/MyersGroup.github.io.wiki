@@ -10,8 +10,11 @@
 |28/02/2024|Yunong||
 |06/03/2024|Nik||
 |13/03/2024|Hrushikesh|
-
-
+|20/03/2024|Ipsita||
+|27/03/2024|Lino||
+|03/04/2024|Simon||
+|10/04/2024|Yunong||
+|17/04/2024|Nik||
 
 # Past Group meeting
 
