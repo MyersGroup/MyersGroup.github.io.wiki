@@ -1,20 +1,20 @@
 # Group meeting schedule
 
-# This term (Hilary 2024)
+# This term （Trinity 2024）
+
 | Date | Presenter |  Topic |
 | ------------- | ------------- | ------------- |
-|24/01/2024|Ipsita||
-|31/01/2024|Ipsita||
-|07/02/2024|Lino||
-|21/02/2024|Simon||
-|28/02/2024|Yunong||
-|06/03/2024|Nik||
-|13/03/2024|Hrushikesh|
-|20/03/2024|Ipsita||
-|27/03/2024|Lino||
-|03/04/2024|Simon||
-|10/04/2024|Yunong||
-|17/04/2024|Nik||
+|17/04/2024|Ipsita|
+|24/04/2024|Simon||
+|01/05/2024|Yunong||
+|08/05/2024|Nik||
+|15/05/2024|Hrushikesh|
+|22/05/2024|Lino|
+|29/05/2024|Ipsita|
+|05/06/2024|Simon||
+|12/06/2024|Yunong||
+|19/06/2024|Nik||
+|26/06/2024|Hrushikesh|
 
 # Past Group meeting
 
@@ -44,7 +44,7 @@
 |05/04/2022|Robbie|Journal club: [Okbay et al. 2022, Polygenic prediction of education attainment within and between families from GWAS in 3 million individuals](https://www.nature.com/articles/s41588-022-01016-z) ([slides](https://twitter.com/AlexTISYoung/status/1509557326935576577?s=20&t=J53bH-HdicUy8Ss3dfd2ZA)) ([twitter](https://twitter.com/AlexTISYoung/status/1509557326935576577?s=20&t=J53bH-HdicUy8Ss3dfd2ZA))|
 
 
-# Trinity 2022
+## Trinity 2022
 
 | Date | Presenter |  Topic |
 | ------------- | ------------- | ------------- |
@@ -64,7 +64,7 @@
 
 
 
-# Michaelmas Term 2022)
+## Michaelmas Term 2022)
 
 | Date | Presenter |  Topic |
 | ------------- | ------------- | ------------- |
@@ -81,7 +81,7 @@
 
 Next: Martin, Isobel
 
-# (Hilary 2023)
+## (Hilary 2023)
 | Date | Presenter |  Topic |
 | ------------- | ------------- | ------------- |
 |17/01/2023|Ana||
@@ -97,7 +97,7 @@ Next: Martin, Isobel
 |05/04/2023|Hrushikesh||
 
 
-# (Trinity 2023)
+## (Trinity 2023)
 | Date | Presenter |  Topic |
 | ------------- | ------------- | ------------- |
 |26/04/2023|Ipsita||
@@ -110,3 +110,16 @@ Next: Martin, Isobel
 |21/06/2023|Nik||
 |28/06/2023|Brynelle||
 |05/07/2023|Hrushikesh||
+
+
+## (Hilary 2024)
+| Date | Presenter |  Topic |
+| ------------- | ------------- | ------------- |
+|24/01/2024|Ipsita||
+|31/01/2024|Ipsita||
+|07/02/2024|Lino||
+|21/02/2024|Simon||
+|28/02/2024|Yunong||
+|06/03/2024|Nik||
+|13/03/2024|Hrushikesh|
+|27/03/2024|Lino||
